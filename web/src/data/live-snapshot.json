@@ -1,101 +1,95 @@
 {
-  "fetchedAt": "2026-12-05T15:03:23.118Z",
+  "fetchedAt": "2026-12-06T15:04:28.133Z",
   "regions": {
     "socal": {
-      "temperature_c": 12,
-      "humidity_pct": 43.64,
-      "wind_speed_mps": 3.6
+      "temperature_c": 11.1,
+      "humidity_pct": 54.24,
+      "wind_speed_mps": 3.1
     },
     "norcal": {
-      "temperature_c": 8,
-      "humidity_pct": 87.19
+      "temperature_c": 8.3,
+      "humidity_pct": 92.78,
+      "wind_speed_mps": 0
     },
     "pnw": {
-      "temperature_c": 7,
-      "humidity_pct": 93.35,
-      "wind_speed_mps": 2.06,
-      "water_level_m": 1.39
+      "temperature_c": 5,
+      "humidity_pct": 100,
+      "wind_speed_mps": 0
     },
     "southwest": {
-      "temperature_c": 9,
-      "humidity_pct": 87.29,
-      "wind_speed_mps": 1.54
+      "temperature_c": 8.3,
+      "humidity_pct": 76.44,
+      "wind_speed_mps": 2.1
     },
     "mountainwest": {
-      "temperature_c": 2,
-      "humidity_pct": 86.6,
-      "wind_speed_mps": 3.6
+      "temperature_c": -1.7,
+      "humidity_pct": 92.19,
+      "wind_speed_mps": 0
     },
     "northrockies": {
-      "temperature_c": -2,
-      "humidity_pct": 92.86,
-      "wind_speed_mps": 3.6
+      "temperature_c": -5,
+      "humidity_pct": 73.52
     },
     "appalachia": {
-      "temperature_c": 13,
+      "temperature_c": 10.6,
       "humidity_pct": 100,
       "wind_speed_mps": 0
     },
     "newengland": {
-      "temperature_c": 8,
-      "humidity_pct": 100,
-      "wind_speed_mps": 3.09
+      "temperature_c": 1,
+      "humidity_pct": 64.25,
+      "wind_speed_mps": 2.06
     },
     "rockies": {
-      "temperature_c": -1,
-      "humidity_pct": 100,
-      "wind_speed_mps": 3.09,
-      "water_level_m": 1.15
+      "temperature_c": -2.8,
+      "humidity_pct": 92.13,
+      "wind_speed_mps": 8.8,
+      "water_level_m": 1.3
     },
     "texas": {
-      "temperature_c": 23,
-      "humidity_pct": 94.11,
-      "wind_speed_mps": 3.09
+      "temperature_c": 17,
+      "humidity_pct": 55.4,
+      "wind_speed_mps": 4.63
     },
     "gulf": {
       "temperature_c": 24,
       "humidity_pct": 94.15,
-      "wind_speed_mps": 5.66,
-      "water_level_m": 0.91
+      "wind_speed_mps": 2.57,
+      "water_level_m": 0.81
     },
     "southeast": {
-      "temperature_c": 28,
-      "humidity_pct": 74.3
-    },
-    "carolinas": {
-      "temperature_c": 17,
-      "humidity_pct": 100,
-      "wind_speed_mps": 2.57
+      "temperature_c": 27,
+      "humidity_pct": 74.14,
+      "wind_speed_mps": 5.14
     },
     "midwest": {
-      "temperature_c": 11,
-      "humidity_pct": 87.48,
-      "wind_speed_mps": 2.57
+      "temperature_c": 15.6,
+      "humidity_pct": 92.57,
+      "wind_speed_mps": 2.1
     },
     "plains": {
-      "temperature_c": 12,
-      "wind_speed_mps": 3.6
+      "temperature_c": 9.4,
+      "wind_speed_mps": 5.7
     },
     "uppermidwest": {
       "temperature_c": 5,
       "humidity_pct": 86.9,
-      "wind_speed_mps": 3.6
+      "wind_speed_mps": 6.17
     },
     "greatlakes": {
-      "temperature_c": 12,
-      "humidity_pct": 87.57,
-      "wind_speed_mps": 2.06
+      "temperature_c": 10,
+      "humidity_pct": 92.88,
+      "wind_speed_mps": 5.7
     },
     "midatlantic": {
-      "temperature_c": 15,
-      "humidity_pct": 93.75,
-      "wind_speed_mps": 4.12
+      "temperature_c": 10,
+      "humidity_pct": 76.19
     },
     "northeast": {
-      "temperature_c": 9,
-      "humidity_pct": 93.45,
-      "wind_speed_mps": 4.12,
-      "water_level_m": 0.7
+      "temperature_c": 3,
+      "humidity_pct": 75,
+      "wind_speed_mps": 3.09,
+      "water_level_m": 0.68
     }
   }
 }
