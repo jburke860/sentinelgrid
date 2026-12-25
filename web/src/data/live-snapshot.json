@@ -1,97 +1,104 @@
 {
-  "fetchedAt": "2026-12-24T13:04:48.940Z",
+  "fetchedAt": "2026-12-25T12:56:41.534Z",
   "regions": {
     "socal": {
-      "temperature_c": 9,
-      "wind_speed_mps": 1.54,
+      "temperature_c": 7.8,
+      "humidity_pct": 51.06,
+      "wind_speed_mps": 2.1,
       "water_level_m": 0.2
     },
     "norcal": {
-      "temperature_c": 6,
-      "humidity_pct": 81.08
+      "temperature_c": 11.7,
+      "humidity_pct": 85.8,
+      "wind_speed_mps": 1.5
     },
     "pnw": {
-      "temperature_c": 8,
-      "humidity_pct": 75.86,
-      "wind_speed_mps": 6.69,
-      "water_level_m": 1.65
+      "temperature_c": 5,
+      "humidity_pct": 88.76,
+      "wind_speed_mps": 2.6,
+      "water_level_m": 1.97
     },
     "southwest": {
-      "temperature_c": 4,
-      "humidity_pct": 35.29,
-      "wind_speed_mps": 3.09
+      "temperature_c": 3.3,
+      "humidity_pct": 54.54,
+      "wind_speed_mps": 0
     },
     "mountainwest": {
-      "temperature_c": -9,
-      "humidity_pct": 67.06,
-      "wind_speed_mps": 4.12
+      "temperature_c": -3.3,
+      "humidity_pct": 68.35,
+      "wind_speed_mps": 2.6
     },
     "northrockies": {
-      "temperature_c": -8,
-      "humidity_pct": 57.15,
-      "wind_speed_mps": 6.69
-    },
-    "appalachia": {
-      "temperature_c": 9,
-      "humidity_pct": 100
-    },
-    "newengland": {
-      "temperature_c": 12,
-      "humidity_pct": 81.88
-    },
-    "rockies": {
-      "temperature_c": -13,
-      "humidity_pct": 55.74,
-      "wind_speed_mps": 4.63,
-      "water_level_m": 1.11
-    },
-    "texas": {
-      "temperature_c": -1,
-      "humidity_pct": 68.85,
-      "wind_speed_mps": 2.06
-    },
-    "gulf": {
-      "temperature_c": 4,
-      "humidity_pct": 48.12,
-      "wind_speed_mps": 5.14,
-      "water_level_m": 1.51
-    },
-    "southeast": {
-      "temperature_c": 25,
-      "humidity_pct": 94.19,
-      "wind_speed_mps": 4.12
-    },
-    "carolinas": {
-      "temperature_c": 18.3,
-      "humidity_pct": 93.31,
+      "temperature_c": 1.7,
+      "humidity_pct": 51.66,
       "wind_speed_mps": 4.6
     },
+    "appalachia": {
+      "temperature_c": -1,
+      "humidity_pct": 54.61,
+      "wind_speed_mps": 5.66
+    },
+    "newengland": {
+      "temperature_c": 12.2,
+      "humidity_pct": 92.99,
+      "wind_speed_mps": 2.6
+    },
+    "rockies": {
+      "temperature_c": 3.3,
+      "humidity_pct": 35.35,
+      "wind_speed_mps": 5.7,
+      "water_level_m": 1.12
+    },
+    "texas": {
+      "temperature_c": -5,
+      "humidity_pct": 92.69,
+      "wind_speed_mps": 0
+    },
+    "gulf": {
+      "temperature_c": 2,
+      "humidity_pct": 69.48,
+      "wind_speed_mps": 0,
+      "water_level_m": 1.48
+    },
+    "southeast": {
+      "temperature_c": 13.9,
+      "humidity_pct": 59.34,
+      "wind_speed_mps": 6.7
+    },
+    "carolinas": {
+      "temperature_c": 0.6,
+      "humidity_pct": 58.1,
+      "wind_speed_mps": 5.1
+    },
     "midwest": {
-      "temperature_c": -3,
-      "humidity_pct": 58.51
+      "temperature_c": -4,
+      "humidity_pct": 58.24,
+      "wind_speed_mps": 3.6
     },
     "plains": {
-      "temperature_c": -5,
-      "wind_speed_mps": 3.6
+      "temperature_c": -3,
+      "wind_speed_mps": 4.12
     },
     "uppermidwest": {
-      "temperature_c": -10,
-      "humidity_pct": 72.54
+      "temperature_c": -14,
+      "humidity_pct": 78.02,
+      "wind_speed_mps": 4.12
     },
     "greatlakes": {
-      "temperature_c": -6,
-      "humidity_pct": 67.75
+      "temperature_c": -7,
+      "humidity_pct": 67.52,
+      "wind_speed_mps": 5.66
     },
     "midatlantic": {
-      "temperature_c": 16,
-      "humidity_pct": 100,
-      "wind_speed_mps": 3.6
+      "temperature_c": 1.1,
+      "humidity_pct": 56.04,
+      "wind_speed_mps": 5.7
     },
     "northeast": {
-      "temperature_c": 11.1,
-      "humidity_pct": 92.93,
-      "wind_speed_mps": 7.2,
-      "water_level_m": 0.66
+      "temperature_c": 12.2,
+      "humidity_pct": 96.76,
+      "wind_speed_mps": 5.1,
+      "water_level_m": 0.94
     }
   }
 }
