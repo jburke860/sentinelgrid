@@ -1,103 +1,102 @@
 {
-  "fetchedAt": "2026-12-30T13:31:49.017Z",
+  "fetchedAt": "2026-12-31T13:47:24.955Z",
   "regions": {
     "socal": {
-      "temperature_c": 12,
-      "humidity_pct": 100,
-      "wind_speed_mps": 5.14,
-      "water_level_m": 0.31
+      "temperature_c": 17,
+      "humidity_pct": 88.01,
+      "wind_speed_mps": 5.66,
+      "water_level_m": 1.35
     },
     "norcal": {
-      "temperature_c": 15,
-      "humidity_pct": 82.26
+      "temperature_c": 11,
+      "humidity_pct": 87.48
     },
     "pnw": {
       "temperature_c": 5,
-      "humidity_pct": 86.9,
-      "wind_speed_mps": 3.09,
-      "water_level_m": 1.57
-    },
-    "southwest": {
-      "temperature_c": 9,
-      "humidity_pct": 49.55,
-      "wind_speed_mps": 3.09
-    },
-    "mountainwest": {
-      "temperature_c": 7,
-      "humidity_pct": 48.98,
-      "wind_speed_mps": 6.69
-    },
-    "northrockies": {
-      "temperature_c": -1,
-      "humidity_pct": 54.61,
-      "wind_speed_mps": 4.63
-    },
-    "appalachia": {
-      "temperature_c": 0,
-      "humidity_pct": 80.23,
-      "wind_speed_mps": 2.06
-    },
-    "newengland": {
-      "temperature_c": 1,
-      "humidity_pct": 74.64,
+      "humidity_pct": 80.94,
       "wind_speed_mps": 2.57
     },
-    "rockies": {
-      "temperature_c": 0,
-      "humidity_pct": 28.88,
-      "wind_speed_mps": 6.17,
-      "water_level_m": 2.34
+    "southwest": {
+      "temperature_c": 11,
+      "humidity_pct": 62.02,
+      "wind_speed_mps": 3.6
     },
-    "texas": {
-      "temperature_c": 1,
-      "humidity_pct": 86.5,
+    "mountainwest": {
+      "temperature_c": 9,
+      "humidity_pct": 49.55,
+      "wind_speed_mps": 6.17
+    },
+    "northrockies": {
+      "temperature_c": 5,
+      "humidity_pct": 56.24,
+      "wind_speed_mps": 5.14
+    },
+    "appalachia": {
+      "temperature_c": -3,
+      "humidity_pct": 100,
       "wind_speed_mps": 0
     },
+    "newengland": {
+      "temperature_c": -4,
+      "humidity_pct": 73.71,
+      "wind_speed_mps": 0
+    },
+    "rockies": {
+      "temperature_c": 2,
+      "humidity_pct": 43.97,
+      "wind_speed_mps": 3.6,
+      "water_level_m": 1.19
+    },
+    "texas": {
+      "temperature_c": 12,
+      "humidity_pct": 100,
+      "wind_speed_mps": 2.57
+    },
     "gulf": {
-      "temperature_c": 7,
-      "humidity_pct": 75.69,
-      "wind_speed_mps": 3.09,
-      "water_level_m": 0.52
+      "temperature_c": 13,
+      "humidity_pct": 93.65,
+      "wind_speed_mps": 3.6,
+      "water_level_m": 0.49
     },
     "southeast": {
-      "temperature_c": 14,
-      "humidity_pct": 71.85,
+      "temperature_c": 15,
+      "humidity_pct": 87.84,
       "wind_speed_mps": 3.6
     },
     "carolinas": {
-      "temperature_c": 1.1,
-      "humidity_pct": 69.29,
-      "wind_speed_mps": 3.6
+      "temperature_c": -2.8,
+      "humidity_pct": 81.04,
+      "wind_speed_mps": 2.1
     },
     "midwest": {
-      "temperature_c": -4,
-      "humidity_pct": 92.75,
-      "wind_speed_mps": 0
+      "temperature_c": 1,
+      "humidity_pct": 74.64,
+      "wind_speed_mps": 5.14
     },
     "plains": {
       "temperature_c": 4,
       "wind_speed_mps": 5.66
     },
     "uppermidwest": {
-      "temperature_c": -2,
-      "humidity_pct": 92.86,
-      "wind_speed_mps": 3.6
+      "temperature_c": -3,
+      "humidity_pct": 86.08,
+      "wind_speed_mps": 4.12
     },
     "greatlakes": {
-      "temperature_c": -3,
-      "humidity_pct": 92.81,
-      "wind_speed_mps": 2.06
+      "temperature_c": 0,
+      "humidity_pct": 80.23,
+      "wind_speed_mps": 3.09
     },
     "midatlantic": {
-      "temperature_c": 3,
-      "humidity_pct": 86.7,
-      "wind_speed_mps": 2.57
+      "temperature_c": -1,
+      "humidity_pct": 74.28,
+      "wind_speed_mps": 1.54
     },
     "northeast": {
-      "temperature_c": 1,
-      "humidity_pct": 69.27,
-      "wind_speed_mps": 5.14,
-      "water_level_m": 1.36
+      "temperature_c": -2,
+      "humidity_pct": 58.77,
+      "wind_speed_mps": 5.66,
+      "water_level_m": 1.31
     }
   }
 }
